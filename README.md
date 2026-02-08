@@ -1,8 +1,3 @@
-<p align="center">
-  <img src="public/profile.png" alt="Suvadip Mondal" width="120" height="120" style="border-radius: 50%;" />
-</p>
-
-<h1 align="center">Suvadip Mondal - Portfolio</h1>
 
 <p align="center">
   <strong>🚀 A modern, animated developer portfolio showcasing my skills, projects & journey</strong>
