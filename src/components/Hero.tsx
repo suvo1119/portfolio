@@ -163,20 +163,6 @@ export default function Hero() {
           </Link>
         </motion.div>
       </motion.div>
-
-      {/* Decorative Elements */}
-      <motion.div
-        initial={{ opacity: 0, scale: 0 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ delay: 1, duration: 0.5 }}
-        className="absolute top-20 right-20 w-20 h-20 border border-primary-500/30 rounded-full hidden lg:block"
-      />
-      <motion.div
-        initial={{ opacity: 0, scale: 0 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ delay: 1.2, duration: 0.5 }}
-        className="absolute bottom-40 left-20 w-12 h-12 bg-primary-500/20 rounded-lg rotate-45 hidden lg:block"
-      />
     </section>
   )
 }
